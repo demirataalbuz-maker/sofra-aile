@@ -1,6 +1,103 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-11-29-pumpkin-red-lentil-soup",
+      "addedOn": "2026-11-29",
+      "title": "Bal kabağı ve kırmızı mercimek çorbası",
+      "summary": "Bal kabağı, kırmızı mercimek ve sarımsakla pişen pürüzsüz bir çorba; yoğurtla servis edilir. Good Food tarifinden uyarlama. Mutfakta denenmedi; görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Çorba",
+      "servings": 4,
+      "minutes": 45,
+      "difficulty": "easy",
+      "water": 1000,
+      "image": "images/daily-2026-11-29-pumpkin-red-lentil-soup.png",
+      "items": [
+        [
+          "oil",
+          15
+        ],
+        [
+          "onion",
+          150
+        ],
+        [
+          "garlic",
+          6
+        ],
+        [
+          "pumpkin",
+          800
+        ],
+        [
+          "lentil",
+          100
+        ],
+        [
+          "yogurt",
+          50
+        ]
+      ],
+      "macros": {
+        "kcal": 198,
+        "protein": 9.1,
+        "carbs": 33.4,
+        "fat": 4.7
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Mutfak tartısı",
+        "Bıçak",
+        "Kesme tahtası",
+        "Büyük tencere",
+        "Kapak",
+        "El blenderı",
+        "Kepçe"
+      ],
+      "steps": [
+        "Soğanı doğra, sarımsağı ince kıy. Bal kabağını kabuğu ve çekirdekleri çıkarılmış yenilebilir kısım olarak 800 g tartıp küple.",
+        "Tencerede yağı ısıtıp soğanı 5 dakika yumuşat. Sarımsak, bal kabağı ve yıkanmış kuru mercimeği ekleyip karıştır.",
+        "1 litre sıcak suyu ekle. Kaynama başlayınca kapağı kapatıp kısık ateşte 25–30 dakika, kabak ve mercimek tamamen yumuşayana kadar pişir.",
+        "El blenderıyla pürüzsüz olana kadar çek. Kıvam koyuysa biraz sıcak su ekle. Dört kâseye böl; her porsiyona ölçülü yoğurdun dörtte birini ekleyerek servis et."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 4, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "oil": "171413",
+          "onion": "170000",
+          "garlic": "169230",
+          "pumpkin": "168448",
+          "lentil": "172420",
+          "yogurt": "171284"
+        },
+        "note": "Mercimek kuru ağırlıktadır; kabak soyulmuş yenilebilir miktardır. Su hesaba kalori katmaz. Kaynak tarifteki krema yerine sade yoğurt kullanıldı; şeker ve tohum eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Creamy pumpkin & lentil soup",
+        "publisher": "Sara Buenfeld / Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/creamy-pumpkin-lentil-soup",
+        "accessedOn": "2026-11-29",
+        "kitchenTested": false,
+        "adaptation": "Kabak ve kırmızı mercimeği birlikte yumuşatıp pürüzsüz çekme yöntemi temel alındı. Sebze suyu yerine su, krema yerine ölçülü yoğurt kullanıldı; kavrulmuş çekirdek ve ilave şeker çıkarıldı. Makrolar katalog malzeme verisinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-11-29",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-11-29-pumpkin-red-lentil-soup.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-11-25-sweetcorn-zucchini-fritters",
       "addedOn": "2026-11-25",
       "title": "Mısırlı kabak mücveri ve yoğurt",
