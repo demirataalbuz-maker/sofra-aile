@@ -1,6 +1,107 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-02-baked-fish-tomato-greens",
+      "addedOn": "2026-12-02",
+      "title": "Fesleğenli çıtır ekmekli fırın balığı",
+      "summary": "Domates üzerinde fırınlanan beyaz balık, fesleğenli çıtır ekmek kırıntısıyla; yanında yeşil fasulye ve brokoli. Good Food tarifinden uyarlama. Mutfakta denenmedi; kapak görseli yapay zekâ üretimi temsili sunumdur.",
+      "category": "Balık",
+      "servings": 2,
+      "minutes": 35,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-02-baked-fish-tomato-greens.png",
+      "items": [
+        [
+          "seabass",
+          300
+        ],
+        [
+          "tomato",
+          400
+        ],
+        [
+          "breadcrumb",
+          20
+        ],
+        [
+          "greenbean",
+          160
+        ],
+        [
+          "broccoli",
+          160
+        ],
+        [
+          "basil",
+          5
+        ],
+        [
+          "oil",
+          10
+        ]
+      ],
+      "macros": {
+        "kcal": 317.8,
+        "protein": 34.5,
+        "carbs": 25.9,
+        "fat": 9.4
+      },
+      "allergens": [
+        "fish",
+        "gluten"
+      ],
+      "dietTags": [],
+      "equipment": [
+        "oven",
+        "stove"
+      ],
+      "tools": [
+        "Mutfak tartısı",
+        "Bıçak",
+        "Kesme tahtası",
+        "Fırın kabı",
+        "Tencere",
+        "Süzgeç",
+        "Küçük kâse"
+      ],
+      "steps": [
+        "Fırını 200°C’ye ısıt. Domatesleri fırın kabına döküp yayın; 10 dakika ön pişirin.",
+        "Balık filetolarını kurulayın. Ekmek kırıntısını ince kıyılmış fesleğen ve yağın yarısıyla karıştırın. Karışımı filetoların üzerine bastırarak paylaştırın.",
+        "Balıkları domateslerin üstüne yerleştirip 12–15 dakika, balık kolayca pul pul ayrılana ve iç sıcaklığı 63°C’ye ulaşana kadar pişirin.",
+        "Bu sırada yeşil fasulye ve brokoliyi kaynar suda 5–7 dakika diri kalacak şekilde haşlayıp süzün. Her tabağa bir balık filetosu, domates ve sebzelerden eşit pay koyarak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "seabass": "175142",
+          "tomato": "170457",
+          "breadcrumb": "174928",
+          "greenbean": "169961",
+          "broccoli": "170379",
+          "basil": "172232",
+          "oil": "171413"
+        },
+        "note": "Balık çiğ yenilebilir fileto, sebzeler yenilebilir kısım olarak tartılır. Ekmek kırıntısı buğday içerir; tuz ve ayrıca pesto eklenmedi. Şeker sayısal verisi eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Baked fish with tomatoes, basil & crispy crumbs",
+        "publisher": "Lucy Netherton / Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/baked-fish-tomatoes-basil-crispy-crumbs",
+        "accessedOn": "2026-12-02",
+        "kitchenTested": false,
+        "adaptation": "Domatesi önce fırında yumuşatıp üstü ekmek kırıntılı balığı aynı kapta pişirme yöntemi uyarlandı. Seabass mevcut doğrulanmış beyaz balık alternatifi olarak kullanıldı; pesto çıkarıldı ve yeşil fasulye ile brokoli ayrı pişirildi. Makrolar katalog besin verisinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-02",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-02-baked-fish-tomato-greens.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-11-29-pumpkin-red-lentil-soup",
       "addedOn": "2026-11-29",
       "title": "Bal kabağı ve kırmızı mercimek çorbası",
