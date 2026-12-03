@@ -1,6 +1,108 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-03-parsley-crumb-trout",
+      "addedOn": "2026-12-03",
+      "title": "Maydanozlu çıtır kırıntılı alabalık",
+      "summary": "Limonlu maydanoz ve ekmek kırıntısı kaplamasıyla ızgarada pişen alabalık; yanında sade haşlanmış patatesle servis edilir. Good Food tarifinden uyarlama. Mutfakta denenmedi, kapak görseli yapay zekâ üretimi temsili sunumdur.",
+      "category": "Balık",
+      "servings": 2,
+      "minutes": 25,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-03-parsley-crumb-trout.png",
+      "items": [
+        [
+          "trout",
+          280
+        ],
+        [
+          "breadcrumb",
+          30
+        ],
+        [
+          "butter",
+          10
+        ],
+        [
+          "parsley",
+          12
+        ],
+        [
+          "lemon",
+          20
+        ],
+        [
+          "potato",
+          300
+        ],
+        [
+          "oil",
+          5
+        ]
+      ],
+      "macros": {
+        "kcal": 434.5,
+        "protein": 33.2,
+        "carbs": 38.1,
+        "fat": 16.2
+      },
+      "allergens": [
+        "fish",
+        "gluten",
+        "milk"
+      ],
+      "dietTags": [],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Mutfak tartısı",
+        "Bıçak",
+        "Kesme tahtası",
+        "Tencere",
+        "Süzgeç",
+        "Fırın tepsisi",
+        "Küçük kâse",
+        "Çatal"
+      ],
+      "steps": [
+        "Patatesleri yıkayıp iri olanları ikiye kes. Kaynar suda 12–15 dakika, çatalla kolay delinecek kadar yumuşayana dek haşla; süz.",
+        "Fırın ızgarasını yüksek ayara getir. Alabalık filetolarını derisi alta gelecek şekilde yağlanmış tepsiye diz.",
+        "Ekmek kırıntısını yumuşamış tereyağı, ince kıyılmış maydanoz ve limon suyuyla karıştır. İnce bir tabaka halinde filetoların üzerine bastır.",
+        "Balığı ızgaranın altında yaklaşık 5–7 dakika, et opaklaşıp kolayca ayrılana ve en kalın yerinde 63°C’ye ulaşana kadar pişir. Patatesle birlikte iki tabağa servis et."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "trout": "173717",
+          "breadcrumb": "174928",
+          "butter": "173430",
+          "parsley": "170416",
+          "lemon": "167747",
+          "potato": "170026",
+          "oil": "171413"
+        },
+        "note": "Alabalık çiğ fileto, patates soyulmuş yenilebilir kısım olarak tartılır. Çiğ balığın en kalın kısmı güvenli pişirme için 63°C’ye ulaşır. Şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Tangy trout",
+        "publisher": "Good Food team",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/tangy-trout",
+        "accessedOn": "2026-12-03",
+        "kitchenTested": false,
+        "adaptation": "Alabalık filetosunu limonlu maydanozlu ekmek kırıntısı ile ızgarada pişirme tekniği temel alındı. Çam fıstığı çıkarıldı, yanında patates servis edildi; miktarlar ve porsiyon makroları kaynaklı katalog malzemelerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-03",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-03-parsley-crumb-trout.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-02-baked-fish-tomato-greens",
       "addedOn": "2026-12-02",
       "title": "Fesleğenli çıtır ekmekli fırın balığı",
