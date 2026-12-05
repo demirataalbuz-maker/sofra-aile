@@ -1,6 +1,109 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-05-corn-bean-avocado-feta-salad",
+      "addedOn": "2026-12-05",
+      "title": "Mısırlı fasulye ve avokado salatası",
+      "summary": "Mısır, kırmızı fasulye, avokado, domates ve beyaz peynir; limonlu hafif sosla harmanlanır. Good Food tarifinden uyarlama. Mutfakta denenmedi, kapak görseli yapay zekâ üretimi temsili sunumdur.",
+      "category": "Salata",
+      "servings": 2,
+      "minutes": 20,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-05-corn-bean-avocado-feta-salad.png",
+      "items": [
+        [
+          "cornCooked",
+          160
+        ],
+        [
+          "kidneybean",
+          240
+        ],
+        [
+          "avocado",
+          100
+        ],
+        [
+          "tomato",
+          150
+        ],
+        [
+          "onion",
+          30
+        ],
+        [
+          "feta",
+          60
+        ],
+        [
+          "lemon",
+          15
+        ],
+        [
+          "oil",
+          10
+        ]
+      ],
+      "macros": {
+        "kcal": 442.1,
+        "protein": 18.6,
+        "carbs": 53.1,
+        "fat": 20.1
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Mutfak tartısı",
+        "Bıçak",
+        "Kesme tahtası",
+        "Küçük kâse",
+        "Salata kâsesi"
+      ],
+      "steps": [
+        "Konserve mısır ve kırmızı fasulyeyi süzüp durulayın. Avokadoyu küp doğrayın; domatesleri ikiye, soğanı ince dilimlere kesin.",
+        "Küçük kâsede limon suyu ile yağı çırpın. Mısır, fasulye, avokado, domates ve soğanı geniş salata kâsesine alın.",
+        "Sosu üzerine gezdirip malzemeleri nazikçe karıştırın. Beyaz peyniri ufalayıp en üste serpin. İki eşit porsiyona bölüp hemen servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "cornCooked": "168399",
+          "kidneybean": "175194",
+          "avocado": "171705",
+          "tomato": "170457",
+          "onion": "170000",
+          "feta": "173420",
+          "lemon": "167747",
+          "oil": "171413"
+        },
+        "note": "Fasulye konserve, süzülmüş ve durulanmış yenilebilir ağırlıktır; mısır pişmiş tanelerdir. Şeker sayısal verisi eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Spicy corn, black bean & feta salad",
+        "publisher": "Jennifer Joyce / Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/spicy-corn-black-bean-feta-salad",
+        "accessedOn": "2026-12-05",
+        "kitchenTested": false,
+        "adaptation": "Mısır, fasulye, avokado, domates ve peynirli ana yemek salatası uyarlanmıştır. Taze koçan yerine pişmiş mısır; siyah fasulye yerine kaynaklı kırmızı fasulye; acı sos ve lime yerine limon kullanıldı. Makrolar katalog besin verisinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-05",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-05-corn-bean-avocado-feta-salad.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-03-parsley-crumb-trout",
       "addedOn": "2026-12-03",
       "title": "Maydanozlu çıtır kırıntılı alabalık",
