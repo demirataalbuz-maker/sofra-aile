@@ -1,6 +1,115 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-06-roasted-cauliflower-chickpea-bulgur",
+      "addedOn": "2026-12-06",
+      "title": "Fırın karnabahar ve nohutlu tahinli bulgur",
+      "summary": "Kimyon ve kırmızı biberle fırınlanmış karnabahar-nohut, bulgur ve limonlu tahin sosuyla birleşir. Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Ana yemek",
+      "servings": 2,
+      "minutes": 40,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-06-roasted-cauliflower-chickpea-bulgur.png",
+      "items": [
+        [
+          "cauliflower",
+          300
+        ],
+        [
+          "chickpea",
+          240
+        ],
+        [
+          "bulgur",
+          100
+        ],
+        [
+          "tahini",
+          20
+        ],
+        [
+          "lemon",
+          15
+        ],
+        [
+          "oil",
+          10
+        ],
+        [
+          "parsley",
+          10
+        ],
+        [
+          "garlic",
+          5
+        ]
+      ],
+      "macros": {
+        "kcal": 516.2,
+        "protein": 21.7,
+        "carbs": 82.1,
+        "fat": 14.6
+      },
+      "allergens": [
+        "gluten",
+        "sesame"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "vegan"
+      ],
+      "equipment": [
+        "oven",
+        "stove"
+      ],
+      "tools": [
+        "Fırın tepsisi",
+        "Pişirme kâğıdı",
+        "Küçük tencere",
+        "Karıştırma kâsesi",
+        "Bıçak",
+        "Kesme tahtası",
+        "Ölçü kaşığı"
+      ],
+      "steps": [
+        "Fırını 220°C’ye ısıtın. Karnabaharı küçük çiçeklere ayırın. Süzülmüş nohut ve karnabaharı yağ, kimyon, toz kırmızı biber ve bir tutam tuzla harmanlayıp tepsiye yayın.",
+        "Sebzeleri 25–30 dakika, karnabahar yumuşayıp kenarları kızarana kadar fırınlayın. Bulgurun üzerine 200 ml kaynar su dökün, kapağı kapalı olarak 10–12 dakika dinlendirin; sonra çatalla havalandırın.",
+        "Tahin, limon suyu, ezilmiş sarımsak ve 2–3 yemek kaşığı suyu pürüzsüz, akışkan bir sos olana kadar çırpın. Gerekirse azar azar su ekleyin.",
+        "Bulguru iki kaseye paylaştırın. Üzerine fırınlanmış karnabahar ve nohudu koyup tahin sosunu gezdirin; kıyılmış maydanozla servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "cauliflower": "169986",
+          "chickpea": "173757",
+          "bulgur": "170688",
+          "tahini": "170189",
+          "lemon": "167747",
+          "oil": "171413",
+          "parsley": "170416",
+          "garlic": "169230"
+        },
+        "note": "Nohut haşlanmış ve süzülmüş; bulgur kuru ağırlıktır. Baharat ve tuz miktarları makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Roasted cauliflower with harissa & chickpea sauce",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/roasted-cauliflower-harissa-chickpea-sauce",
+        "accessedOn": "2026-12-06",
+        "kitchenTested": false,
+        "adaptation": "Fırınlanmış karnabahar, nohut ve tahinli yoğurt/sos bileşimi esin kaynağından uyarlandı. Harissa sosu yerine limonlu tahin kullanıldı; öğünü tamamlamak için sade bulgur eklendi. Makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-06",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-06-roasted-cauliflower-chickpea-bulgur.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-05-corn-bean-avocado-feta-salad",
       "addedOn": "2026-12-05",
       "title": "Mısırlı fasulye ve avokado salatası",
