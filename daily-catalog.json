@@ -1,6 +1,110 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-07-beetroot-green-lentil-stew",
+      "addedOn": "2026-12-07",
+      "title": "Pancarlı yeşil mercimek yahnisi",
+      "summary": "Pancar ve domatesle pişen yeşil mercimek; limonlu süzme yoğurt ve maydanozla tamamlanır. BBC Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Bakliyat",
+      "servings": 2,
+      "minutes": 35,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-07-beetroot-green-lentil-stew.png",
+      "items": [
+        [
+          "lentilCooked",
+          250
+        ],
+        [
+          "beet",
+          200
+        ],
+        [
+          "onion",
+          80
+        ],
+        [
+          "tomato",
+          150
+        ],
+        [
+          "oil",
+          10
+        ],
+        [
+          "greekyogurt",
+          100
+        ],
+        [
+          "lemon",
+          10
+        ],
+        [
+          "parsley",
+          10
+        ]
+      ],
+      "macros": {
+        "kcal": 294.1,
+        "protein": 19.3,
+        "carbs": 43.8,
+        "fat": 6.1
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Orta boy tencere",
+        "Kesme tahtası",
+        "Bıçak",
+        "Tahta kaşık",
+        "Küçük kâse"
+      ],
+      "steps": [
+        "Soğanı ince doğrayın; pancarı soyup küçük küpler halinde kesin. Tencerede zeytinyağını ısıtıp soğanı 3–4 dakika yumuşatın.",
+        "Pancar ve doğranmış domatesi ekleyip 2 dakika karıştırın. Yaklaşık 350 ml sıcak su ekleyin, kapağı kapatıp pancar yumuşayana kadar 15–18 dakika kısık-orta ateşte pişirin.",
+        "Haşlanmış yeşil mercimeği tencereye katın. Kıvamı koyu gelirse biraz daha sıcak su ekleyin; 7–8 dakika birlikte pişirip tuzunu ayarlayın.",
+        "Süzme yoğurdu limon suyuyla karıştırın. Yahniden iki kaseye pay edip üzerine yoğurtlu karışımı ve kıyılmış maydanozu ekleyerek sıcak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "lentilCooked": "172421",
+          "beet": "169145",
+          "onion": "170000",
+          "tomato": "170457",
+          "oil": "171413",
+          "greekyogurt": "170894",
+          "lemon": "167747",
+          "parsley": "170416"
+        },
+        "note": "Mercimek haşlanmış ve süzülmüş; pancar, soğan ve domates çiğ yenilebilir ağırlıktır. Pişirme suyu, tuz ve limon kabuğu makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Beetroot red lentils",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/premium/beetroot-red-lentils",
+        "accessedOn": "2026-12-07",
+        "kitchenTested": false,
+        "adaptation": "Pancar ve mercimeği tencerede pişirme fikri BBC Good Food tarifinden uyarlandı. Kırmızı mercimek yerine kaynaklı yeşil mercimek, domates ve soğan kullanıldı; servis limonlu süzme yoğurtla tamamlandı. Makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-07",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-07-beetroot-green-lentil-stew.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-06-roasted-cauliflower-chickpea-bulgur",
       "addedOn": "2026-12-06",
       "title": "Fırın karnabahar ve nohutlu tahinli bulgur",
