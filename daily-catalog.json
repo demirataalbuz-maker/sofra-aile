@@ -1,6 +1,108 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-08-savory-oats-mushroom-spinach-egg",
+      "addedOn": "2026-12-08",
+      "title": "Mantarlı ıspanaklı tuzlu yulaf kasesi",
+      "summary": "Sütle pişen yulafın üzerine mantar, ıspanak, yumurta ve beyaz peynir eklenir. RTE tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Kahvaltı",
+      "servings": 2,
+      "minutes": 25,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-08-savory-oats-mushroom-spinach-egg.png",
+      "items": [
+        [
+          "oats",
+          100
+        ],
+        [
+          "milk",
+          200
+        ],
+        [
+          "mushroom",
+          150
+        ],
+        [
+          "spinach",
+          60
+        ],
+        [
+          "egg",
+          2
+        ],
+        [
+          "oil",
+          5
+        ],
+        [
+          "feta",
+          30
+        ]
+      ],
+      "macros": {
+        "kcal": 407.3,
+        "protein": 21.4,
+        "carbs": 43.1,
+        "fat": 17.4
+      },
+      "allergens": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Küçük tencere",
+        "Yapışmaz tava",
+        "Tahta kaşık",
+        "Bıçak",
+        "Kesme tahtası",
+        "İki servis kâsesi"
+      ],
+      "steps": [
+        "Yulaf ve sütü küçük tencereye alın. Kısık-orta ateşte, sık sık karıştırarak 5–7 dakika yumuşak ve koyu bir kıvam alana kadar pişirin. Kıvamı açmak için gerekirse biraz su ekleyin.",
+        "Bu sırada mantarları dilimleyin. Tavada zeytinyağının yarısını ısıtıp mantarları suyunu salıp kızarana kadar 5–6 dakika pişirin. Ispanağı ekleyip sönene kadar 1–2 dakika çevirin; tavadan alın.",
+        "Kalan yağla aynı tavada yumurtaları istediğiniz kıvama gelene kadar pişirin. Yumurtanın beyazı tamamen katılaşana kadar pişirdiğinizden emin olun.",
+        "Yulafı iki kâseye paylaştırın. Üzerine mantarlı ıspanağı ve yumurtayı koyun; ufalanmış beyaz peyniri ekleyip sıcak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "oats": "173904",
+          "milk": "172217",
+          "mushroom": "169251",
+          "spinach": "168462",
+          "egg": "171287",
+          "oil": "171413",
+          "feta": "173420"
+        },
+        "note": "Yulaf kuru; mantar ve ıspanak çiğ yenilebilir ağırlıktır; yumurta adedi gramsPerUnit (50 g/adet) üzerinden hesaplandı. Pişirme suyu, tuz ve karabiber makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Savoury oats with mushrooms and eggs",
+        "publisher": "RTÉ Lifestyle",
+        "sourceUrl": "https://www.rte.ie/lifestyle/recipes/2020/0812/1158719-savoury-oats-with-mushrooms-and-eggs/",
+        "accessedOn": "2026-12-08",
+        "kitchenTested": false,
+        "adaptation": "Tuzlu yulafı mantar ve yumurtayla servis etme fikri RTÉ tarifinden uyarlandı. Ispanak ve az miktarda beyaz peynir eklendi; sütlü yulaf tabanı kullanıldı. Makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-08",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-08-savory-oats-mushroom-spinach-egg.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-07-beetroot-green-lentil-stew",
       "addedOn": "2026-12-07",
       "title": "Pancarlı yeşil mercimek yahnisi",
