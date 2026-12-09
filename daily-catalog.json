@@ -1,6 +1,103 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-09-lemon-chicken-green-bean-stew",
+      "addedOn": "2026-12-09",
+      "title": "Limonlu tavuk ve taze fasulye tenceresi",
+      "summary": "Tavuk butu; pırasa, taze fasulye, patates ve bezelyeyle tek tencerede pişer, limonla tamamlanır. BBC Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Tavuk",
+      "servings": 2,
+      "minutes": 35,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-09-lemon-chicken-green-bean-stew.png",
+      "items": [
+        [
+          "chicken-thigh",
+          300
+        ],
+        [
+          "leek",
+          100
+        ],
+        [
+          "potato",
+          200
+        ],
+        [
+          "greenbean",
+          150
+        ],
+        [
+          "peas",
+          100
+        ],
+        [
+          "oil",
+          8
+        ],
+        [
+          "lemon",
+          15
+        ]
+      ],
+      "macros": {
+        "kcal": 387.8,
+        "protein": 36.4,
+        "carbs": 37.1,
+        "fat": 10.8
+      },
+      "allergens": [],
+      "dietTags": [
+        "high-protein"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Geniş tencere",
+        "Kesme tahtası",
+        "Bıçak",
+        "Maşa",
+        "Limon sıkacağı"
+      ],
+      "steps": [
+        "Tavuk butunu 2–3 cm küpler halinde kesin. Pırasayı ince dilimleyin; patatesleri küçük küpler halinde doğrayın. Taze fasulyeleri ayıklayıp 3–4 cm uzunlukta kesin.",
+        "Tencerede zeytinyağını ısıtın. Tavuk parçalarını tek kat halinde, ara sıra çevirerek yüzeyleri hafifçe kızarana kadar 5–6 dakika pişirin.",
+        "Pırasayı ekleyip 2 dakika yumuşatın. Patates, taze fasulye ve yaklaşık 300 ml sıcak suyu ekleyin. Kapağı kapalı şekilde kısık-orta ateşte 12 dakika pişirin.",
+        "Bezelyeyi ekleyin ve tavuk tamamen pişip patatesler yumuşayana kadar 8–10 dakika daha kaynatın. Tavuk parçalarının iç sıcaklığı 74°C’ye ulaşmalı. Ocaktan aldıktan sonra limon suyunu karıştırıp sıcak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "chicken-thigh": "173627",
+          "leek": "169246",
+          "potato": "170026",
+          "greenbean": "169961",
+          "peas": "170016",
+          "oil": "171413",
+          "lemon": "167747"
+        },
+        "note": "Tavuk butu kemiksiz, derisiz ve çiğ; patates, pırasa ve taze fasulye çiğ; bezelye çözündürülmüş ağırlıktır. Su, tuz ve baharat makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Summer chicken stew",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/summer-chicken-stew",
+        "accessedOn": "2026-12-09",
+        "kitchenTested": false,
+        "adaptation": "Tavuk butu, yeşil fasulye, bezelye, pırasa, patates ve limonlu tek tencere yöntemi BBC Good Food tarifinden uyarlandı. Mevsimlik yeni patates yerine katalogdaki patates kullanıldı; makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-09",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-09-lemon-chicken-green-bean-stew.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-08-savory-oats-mushroom-spinach-egg",
       "addedOn": "2026-12-08",
       "title": "Mantarlı ıspanaklı tuzlu yulaf kasesi",
