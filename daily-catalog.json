@@ -1,6 +1,108 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-10-roasted-carrot-quinoa-spinach-feta",
+      "addedOn": "2026-12-10",
+      "title": "Kimyonlu fırın havuçlu kinoa ve ıspanak salatası",
+      "summary": "Kimyonla fırınlanan havuç, kinoa ve ıspanakla buluşur; limon ve beyaz peynirle tamamlanır. BBC Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Salata",
+      "servings": 2,
+      "minutes": 35,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-10-roasted-carrot-quinoa-spinach-feta.png",
+      "items": [
+        [
+          "quinoa",
+          90
+        ],
+        [
+          "carrot",
+          250
+        ],
+        [
+          "spinach",
+          60
+        ],
+        [
+          "feta",
+          50
+        ],
+        [
+          "oil",
+          10
+        ],
+        [
+          "lemon",
+          15
+        ],
+        [
+          "parsley",
+          5
+        ]
+      ],
+      "macros": {
+        "kcal": 336.7,
+        "protein": 12,
+        "carbs": 43.6,
+        "fat": 13.6
+      },
+      "allergens": [
+        "milk"
+      ],
+      "dietTags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "equipment": [
+        "oven",
+        "stove"
+      ],
+      "tools": [
+        "Fırın tepsisi",
+        "Pişirme kâğıdı",
+        "Küçük tencere",
+        "Karıştırma kâsesi",
+        "Bıçak",
+        "Kesme tahtası"
+      ],
+      "steps": [
+        "Fırını 220°C’ye ısıtın. Havuçları soyup ince uzun parçalar halinde kesin. Zeytinyağının yarısı, kimyon ve bir tutam karabiberle harmanlayıp tepsiye tek kat yayın.",
+        "Havuçları yumuşayıp kenarları kızarana kadar 20–25 dakika fırınlayın. Bu sırada kinoayı ince süzgeçte durulayın; tencereye alın, üzerine 180 ml su ekleyip kapağı kapalı olarak 12–15 dakika suyunu çekene kadar pişirin. 5 dakika dinlendirip çatalla havalandırın.",
+        "Sıcakken ıspanağı kinoaya katıp yapraklar hafifçe sönene kadar karıştırın. Kalan yağı ve limon suyunu ekleyin.",
+        "Kinoalı ıspanak karışımını iki tabağa paylaştırın. Üzerine fırın havuçları yerleştirip ufalanmış beyaz peynir ve kıyılmış maydanoz serpin. Ilık servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "quinoa": "168874",
+          "carrot": "170393",
+          "spinach": "168462",
+          "feta": "173420",
+          "oil": "171413",
+          "lemon": "167747",
+          "parsley": "170416"
+        },
+        "note": "Kinoa kuru; havuç ve ıspanak çiğ yenilebilir ağırlıktır. Pişirme suyu, kimyon, tuz ve karabiber makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Farro salad with roasted carrots & feta",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/2554638/farro-salad-with-roasted-carrots-and-feta",
+        "accessedOn": "2026-12-10",
+        "kitchenTested": false,
+        "adaptation": "Fırın havuç, tahıl, ıspanak ve feta kombinasyonu BBC Good Food tarifinden uyarlandı. Farro yerine katalogdaki kinoa kullanıldı; havuç kimyonla fırınlandı ve limonlu sos eklendi. Makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-10",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-10-roasted-carrot-quinoa-spinach-feta.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-09-lemon-chicken-green-bean-stew",
       "addedOn": "2026-12-09",
       "title": "Limonlu tavuk ve taze fasulye tenceresi",
