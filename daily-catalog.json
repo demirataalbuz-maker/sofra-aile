@@ -1,6 +1,110 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-11-artichoke-white-bean-soup",
+      "addedOn": "2026-12-11",
+      "title": "Enginar ve beyaz fasulye çorbası",
+      "summary": "Enginar, patates ve beyaz fasulyeyle hazırlanan pürüzsüz çorba; limon, maydanoz ve kızarmış tam buğday ekmeğiyle servis edilir. BBC Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Çorba",
+      "servings": 2,
+      "minutes": 35,
+      "difficulty": "easy",
+      "image": "images/daily-2026-12-11-artichoke-white-bean-soup.png",
+      "items": [
+        [
+          "artichoke",
+          250
+        ],
+        [
+          "whitebean",
+          180
+        ],
+        [
+          "potato",
+          100
+        ],
+        [
+          "onion",
+          50
+        ],
+        [
+          "oil",
+          8
+        ],
+        [
+          "lemon",
+          15
+        ],
+        [
+          "parsley",
+          5
+        ],
+        [
+          "bread",
+          60
+        ]
+      ],
+      "macros": {
+        "kcal": 345.9,
+        "protein": 18,
+        "carbs": 60.3,
+        "fat": 5.7
+      },
+      "allergens": [
+        "gluten"
+      ],
+      "dietTags": [
+        "vegetarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Orta boy tencere",
+        "El blenderı",
+        "Bıçak",
+        "Kesme tahtası",
+        "Küçük tava"
+      ],
+      "steps": [
+        "Soğanı ince doğrayın; enginarları ve patatesi küçük parçalar halinde kesin. Tencerede zeytinyağını ısıtıp soğanı 3 dakika yumuşatın.",
+        "Enginar ve patatesi tencereye ekleyin. Üzerini yaklaşık 2 cm geçecek kadar sıcak su koyup kapağı kapalı şekilde 15–18 dakika, sebzeler yumuşayana kadar pişirin.",
+        "Süzülmüş beyaz fasulyeyi ekleyip 5 dakika daha kaynatın. El blenderıyla pürüzsüzleştirin; koyu gelirse sıcak su ekleyerek kıvamını açın. Limon suyu ve tuzu karıştırın.",
+        "Ekmek dilimlerini kuru tavada iki yüzü kızarana kadar ısıtın. Çorbayı iki kâseye paylaştırıp kıyılmış maydanoz serpin ve kızarmış ekmekle sıcak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "artichoke": "169205",
+          "whitebean": "175203",
+          "potato": "170026",
+          "onion": "170000",
+          "oil": "171413",
+          "lemon": "167747",
+          "parsley": "170416",
+          "bread": "172688"
+        },
+        "note": "Enginar, patates ve soğan çiğ yenilebilir ağırlık; fasulye haşlanmış ve süzülmüş, ekmek porsiyon başı 30 g’dır. Pişirme suyu, tuz ve karabiber makroya eklenmedi; şeker değeri eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "Artichoke soup with Parmesan sticks",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/artichoke-soup-parmesan-sticks",
+        "accessedOn": "2026-12-11",
+        "kitchenTested": false,
+        "adaptation": "Enginar çorbası tarifinden uyarlandı. Daha doyurucu bir çorba için kaynakta önerilen butterbean eklemesi beyaz fasulyeyle yapıldı; Parmesan çubukları yerine tam buğday ekmeği servis edildi. Makrolar katalogdaki doğrulanmış malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-11",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-11-artichoke-white-bean-soup.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-10-roasted-carrot-quinoa-spinach-feta",
       "addedOn": "2026-12-10",
       "title": "Kimyonlu fırın havuçlu kinoa ve ıspanak salatası",
