@@ -1,6 +1,116 @@
 {
   "recipes": [
     {
+      "id": "daily-2026-12-12-salmon-fishcakes-yogurt",
+      "addedOn": "2026-12-12",
+      "title": "Somonlu balık köftesi, limonlu yoğurtla",
+      "summary": "Patatesle yumuşatılmış, tavada kızaran somon köfteleri limonlu maydanozlu yoğurtla servis edilir. BBC Good Food tarifinden uyarlanmıştır; mutfakta denenmedi, görsel yapay zekâ üretimi temsili sunumdur.",
+      "category": "Balık",
+      "servings": 2,
+      "minutes": 40,
+      "difficulty": "medium",
+      "image": "images/daily-2026-12-12-salmon-fishcakes-yogurt.png",
+      "items": [
+        [
+          "salmon",
+          250
+        ],
+        [
+          "potato",
+          200
+        ],
+        [
+          "egg",
+          1
+        ],
+        [
+          "breadcrumb",
+          25
+        ],
+        [
+          "oil",
+          10
+        ],
+        [
+          "greekyogurt",
+          100
+        ],
+        [
+          "lemon",
+          15
+        ],
+        [
+          "parsley",
+          10
+        ]
+      ],
+      "macros": {
+        "kcal": 499.3,
+        "protein": 37.6,
+        "carbs": 29.3,
+        "fat": 25.1
+      },
+      "allergens": [
+        "fish",
+        "egg",
+        "gluten",
+        "milk"
+      ],
+      "dietTags": [
+        "pescatarian"
+      ],
+      "equipment": [
+        "stove"
+      ],
+      "tools": [
+        "Orta boy tencere",
+        "Tava",
+        "Karıştırma kâsesi",
+        "Çatal",
+        "Bıçak",
+        "Kesme tahtası",
+        "Spatula"
+      ],
+      "steps": [
+        "Patatesi soyup küçük küpler halinde kesin. Kaynar suda 12–15 dakika, çatal kolayca girene kadar haşlayıp süzün ve ezin.",
+        "Somonu tavaya alın, üzerini az miktarda suyla kaplayın. Hafifçe kaynayan suda 8–10 dakika, içi opaklaşıp kolayca ayrılana kadar pişirin. Süzüp soğutun, deri ve kılçık kontrolü yaparak çatalla iri parçalara ayırın.",
+        "Ezilmiş patatesi somonla karıştırın. Yumurtayı ekleyip tamamen harmanlayın; kıyılmış maydanozun yarısını ve limon suyunun yarısını katın. Dört eşit köfte biçimlendirin, galeta ununa bulayın.",
+        "Yağı yapışmaz tavada orta ateşte ısıtın. Köfteleri her yüzü 3–4 dakika kızarıp içi iyice ısınana kadar pişirin. Çiğ somonla temas etmiş kap ve gereçleri tekrar kullanmadan önce yıkayın.",
+        "Yoğurdu kalan limon suyu ve maydanozla karıştırın. Köfteleri limonlu yoğurt sosuyla sıcak servis edin."
+      ],
+      "nutritionCalculation": {
+        "basis": "Miktar × gramsPerUnit × 100 g besin değeri / 100; toplam / 2, bir ondalığa yuvarlandı.",
+        "source": "USDA FoodData Central · SR Legacy 2018; ana katalogdaki source-checked kayıtlar",
+        "sourceIds": {
+          "salmon": "175167",
+          "potato": "170026",
+          "egg": "171287",
+          "breadcrumb": "174928",
+          "oil": "171413",
+          "greekyogurt": "170894",
+          "lemon": "167747",
+          "parsley": "170416"
+        },
+        "note": "Somon ve patates çiğ yenilebilir ağırlıktır; yumurta miktarı 1 adet (katalogda 50 g/adet); süzme yoğurt yağsızdır. Tuz, karabiber ve haşlama suyu makroya dahil edilmedi; şeker verisi eklenmedi."
+      },
+      "recipeProvenance": {
+        "type": "source-based-adaptation",
+        "sourceTitle": "The best salmon fish cakes",
+        "publisher": "BBC Good Food",
+        "sourceUrl": "https://www.bbcgoodfood.com/recipes/2195659/the-best-salmon-fish-cakes",
+        "accessedOn": "2026-12-12",
+        "kitchenTested": false,
+        "adaptation": "Somonlu balık köftesi yaklaşımından uyarlandı; miktarlar iki porsiyona göre düzenlendi, limonlu yoğurt sosu eklendi. Makrolar katalogdaki kaynak doğrulamalı malzeme verilerinden yeniden hesaplandı."
+      },
+      "imageProvenance": {
+        "type": "ai-generated",
+        "tool": "built-in image_gen",
+        "createdOn": "2026-12-12",
+        "description": "Özgün yapay zekâ görseli; temsili sunumdur.",
+        "promptFile": "images/daily-2026-12-12-salmon-fishcakes-yogurt.provenance.json"
+      }
+    },
+    {
       "id": "daily-2026-12-11-artichoke-white-bean-soup",
       "addedOn": "2026-12-11",
       "title": "Enginar ve beyaz fasulye çorbası",
